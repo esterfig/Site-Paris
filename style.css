@@ -1,0 +1,162 @@
+/* ESTILIZAÇÕES PADRÃO PARA TODA A PÁGINA */
+body, td, th{
+    font-family: Tahoma, Geneva, sans-serif;
+    font-size: 14px;
+    color: #000;
+}
+
+body{
+    background-color: #f9f5ec;
+    background-image: url(imagens/back-paris.jpg);
+    background-repeat: repeat-x;
+    margin-top: 0px;
+    width: 960px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* ESTILIZAÇÃO DO MENU */
+#menu{
+    background: url(imagens/logotipo.png) no-repeat;
+    text-align: right;
+    padding-top: 90px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+#menu p{
+    font-size: 20px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+#menu p a{
+    font-weight: normal;
+    color: #71000d;
+    text-decoration: none;
+    margin-left: 10px;
+    padding-top: 3px;
+    padding-right: 25px;
+    padding-left: 25px;
+    border-top: 2px solid #14316b;
+}
+
+#menu p a:hover{
+    background: #d8e1f3;
+}
+
+/* ESTILIZANDO OS LINKS */
+a:link{
+    color: #14316b;
+    font-weight: bold;
+    text-decoration: none;
+}
+a:visited{
+    text-decoration: none;
+    color: #14316b;
+}
+a:hover{
+    text-decoration: underline;
+    color: #990000;
+    font-weight: bold;
+}
+a:active{
+    text-decoration: none;
+}
+
+/* ESTILIZAÇÃO DOS CONTEÚDOS H1, H2 E H3 */
+h1{
+    font-size: 50px;
+    color: #14316b;
+    font-weight: normal;
+    margin-bottom: 0px;
+}
+h2{
+    font-size: 20px;
+    background: #9eb6e2;
+    color: #fff;
+    font-weight: normal;
+    padding: 10px;
+    margin-top: 0px;
+}
+h3{
+    font-size: 20px;
+    color: #14316b;
+    font-weight: normal;
+    border-bottom: 3px solid #14316b;
+}
+
+/* ESTILIZANDO A DIV TITULOS */
+#titulos{
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+/* ESTILIZAÇÃO DA DIV CONTEÚDO */
+#conteudo{
+    text-align: justify;
+    margin-left: 240px;
+    padding-right: 15px;
+}
+#conteudo p img{
+    border: 2px solid #990000;
+    padding: 10px;
+    margin-right: 7px;
+    margin-bottom: 14px;
+}
+
+/*ESTILIZAÇÃO DA TABELA*/
+
+table{
+    width: 600px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+caption{
+    background: #14316b;
+    color: #fff;
+    font-weight: bolder;
+    padding: 7px;
+}
+
+th{
+    background: #990000;
+    color: #fff;
+    text-align: center;
+    padding: 5px;
+}
+
+td{
+    background: #9eb6e2;
+    padding: 5px;
+    border-bottom: 1px solid #900;
+}
+
+#box{
+    font-size: 16px;
+    list-style: 25px;
+    border: thin dashed #14316b;
+    background: url(imagens/back-box.gif) #9eb6e2;
+    font-weight: bolder;
+    color: #14316b;
+    padding: 30px 60px;
+    width: 480;
+}
+
+.destaque{
+    font-size: 14px;
+    background: #fff;
+    color: #900;
+    padding: 3px;
+}
+
+ /* Estilização dos Marcadores*/
+ #conteudo ul li{
+  
+    padding-bottom: 10px ;
+    list-style: url(imagens/lista-losango.gif);
+ }
+  #conteudo ul li{
+    padding-left: 25px;
+  }
